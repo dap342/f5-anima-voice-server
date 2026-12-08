@@ -95,6 +95,6 @@ with a used 3060) running the same container: change the URL and done.
 
 ## Security notes
 
-- Never commit or paste tokens into notebooks in plain text; if you used the
-  Colab notebook before this server, rotate any token that lived in it.
+- Never commit or paste tokens into notebooks or code in plain text; if any
+  token was ever pasted somewhere in plain text, rotate it before reuse.
 - `modal secret list` shows which secrets exist; values are write-only.

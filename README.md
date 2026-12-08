@@ -41,9 +41,8 @@ Errors: `401` (bad token), `404` (unknown voice), `422` (empty text or over
 | --- | --- | --- |
 | [docs/deploy-modal.md](docs/deploy-modal.md) | **Modal (recommended)** | $30/month of free credits; scale-to-zero |
 | [docs/deploy-runpod.md](docs/deploy-runpod.md) | RunPod serverless HTTP | ~$1–4/month on community GPUs |
-| [notebook/f5_tts_server_colab.ipynb](notebook/f5_tts_server_colab.ipynb) | Google Colab + ngrok | free, but ~12 h sessions |
 
-The same `server.py` + `Dockerfile` run on all three; only the launcher
+The same `server.py` + `Dockerfile` run on both; only the launcher
 changes. Quick start with Modal:
 
 ```bash

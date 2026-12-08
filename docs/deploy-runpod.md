@@ -1,9 +1,9 @@
 # F5-TTS voice server on RunPod Serverless
 
-Replaces the `f5_tts_server_colab.ipynb` notebook: same FastAPI app, same
-`custom_tts` contract, but **no Colab, no Drive and no ngrok** — the public
-URL is fixed and the worker boots only when a request arrives (scale to
-zero).
+The serverless replacement for the old Colab + ngrok workflow: same FastAPI
+app, same `custom_tts` contract, but **no Colab, no Drive and no ngrok** — the
+public URL is fixed and the worker boots only when a request arrives (scale
+to zero).
 
 ## Architecture (what each piece is)
 
@@ -144,4 +144,4 @@ at home on your own GPU — migrating means changing one URL.
 ## Security notes
 
 Never commit tokens or paste them into notebooks in plain text; rotate any
-token that ever lived in the Colab notebook.
+token that was ever pasted somewhere in plain text.

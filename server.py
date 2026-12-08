@@ -1,6 +1,6 @@
 """F5-TTS voice server for Animama (`custom_tts`) — serverless edition.
 
-Adapted from f5_tts_server_colab.ipynb (cells 3 and 4): the same FastAPI app
+Adapted from the original Colab notebook (cells 3 and 4): the same FastAPI app
 and the same contract the Animama `custom_tts` provider expects
 (see README.md → "HTTP contract"):
 
