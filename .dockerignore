@@ -1,0 +1,11 @@
+# Models and audio never go inside the Docker image: they live on the volume.
+*.safetensors
+*.pt
+*.wav
+*.flac
+hf-cache/
+__pycache__/
+*.pyc
+.env
+docs/
+notebook/

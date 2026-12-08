@@ -1,0 +1,10 @@
+# Official pairs from the torch↔torchcodec matrix (pytorch/torchcodec README):
+# torchcodec 0.7.0 ↔ torch 2.8, Python 3.9-3.13.
+# The base image (pytorch/pytorch:2.8.0-cuda12.6-cudnn9-runtime) already
+# ships torch/torchaudio 2.8.0+cu126; these lines pin the whole pip
+# resolution: if any dependency ever demanded another version, the build
+# FAILS instead of silently installing a second CUDA stack (which is what
+# happened to the first image attempt).
+torch==2.8.0
+torchaudio==2.8.0
+torchcodec==0.7.0
